@@ -5,7 +5,7 @@ Senior full-stack software engineer with over a decade of experience designing, 
 
 ---
 
-## 🛠 Technical Arsenal
+## Technical Arsenal
 
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -41,13 +41,13 @@ Senior full-stack software engineer with over a decade of experience designing, 
 
 ---
 
-### 🎯 Core Competencies
+## Core Competencies
 
 - **System & API Architecture:** Designing fault-tolerant service boundaries, GraphQL and REST APIs, and cloud-native platforms built for multi-year evolution.
 - **Performance & Scalability:** Tuning relational and document queries, multi-tier caching with Redis, and eliminating bottlenecks across high-throughput workloads.
 - **End-to-End Ownership:** Driving features from data modeling, backend services, and container orchestration through polished frontend interfaces.
 
-### 💡 Engineering Approach
+## Engineering Approach
 
 - **Pragmatic Trade-Offs:** Over 10 years of shipping production software has taught me to match architectural complexity to real scale and business impact—avoiding over-engineering while protecting core reliability.
 - **Maintainability & Clarity:** I favor explicit contracts, clean boundaries, and readable implementations that make onboarding, debugging, and refactoring predictable for teams.
