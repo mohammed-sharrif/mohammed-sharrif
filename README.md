@@ -1,7 +1,7 @@
 # Mohammed Sharrif
-**Senior Full-Stack Software Engineer**
+**Senior Full-Stack Software Engineer | 10+ Years of Experience**
 
-I'm a senior full-stack engineer focused on building scalable backends and reliable infrastructure. I care about writing maintainable code, designing clean API architectures, and shipping products that perform well under pressure without slowing down the development cycle.
+Senior full-stack software engineer with over a decade of experience designing, building, and operating resilient distributed systems, scalable backend services, and responsive web applications. Proven track record turning complex product and infrastructure requirements into clean APIs, low-latency data layers, and maintainable codebases without slowing down shipping velocity.
 
 ---
 
@@ -12,7 +12,7 @@ I'm a senior full-stack engineer focused on building scalable backends and relia
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### Backend & APIs
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
@@ -43,12 +43,12 @@ I'm a senior full-stack engineer focused on building scalable backends and relia
 
 ### 🎯 Core Competencies
 
-- **System Architecture:** Building cloud-native backends, reliable microservices, and structured APIs.
-- **Performance & Scaling:** Optimizing database queries, caching strategies, and actively reducing latency.
-- **End-to-End Delivery:** Owning product features from the initial database schema all the way down to the UI.
+- **System & API Architecture:** Designing fault-tolerant service boundaries, GraphQL and REST APIs, and cloud-native platforms built for multi-year evolution.
+- **Performance & Scalability:** Tuning relational and document queries, multi-tier caching with Redis, and eliminating bottlenecks across high-throughput workloads.
+- **End-to-End Ownership:** Driving features from data modeling, backend services, and container orchestration through polished frontend interfaces.
 
 ### 💡 Engineering Approach
 
-- **Pragmatic Problem Solving:** I focus on delivering tangible business value, balancing robust, scalable architecture with the need for rapid product iteration.
-- **Maintainability First:** I build systems designed for the long term—prioritizing clean code, logical infrastructure, and clear patterns over unnecessarily complex solutions.
-- **Operational Excellence:** From optimizing data layers to ensuring reliable cloud deployments, I treat system performance and developer experience as critical product features.
+- **Pragmatic Trade-Offs:** Over 10 years of shipping production software has taught me to match architectural complexity to real scale and business impact—avoiding over-engineering while protecting core reliability.
+- **Maintainability & Clarity:** I favor explicit contracts, clean boundaries, and readable implementations that make onboarding, debugging, and refactoring predictable for teams.
+- **Operational & Developer Excellence:** I treat observability, deployment safety, fast feedback loops, and ergonomic tooling as first-class parts of the product.
